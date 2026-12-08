@@ -111,10 +111,22 @@ LoraLearn/
 
 ---
 
-## Демонстрация
+## Примеры результатов (Eval-генерации)
 
-> Раздел для визуальных материалов (скриншоты интерфейса, карточка очереди прогонов, нейтральная SFW-сетка сравнения `w = 0.0` vs `LoRA`).
-> *Изображения могут быть добавлены в папку `assets/` без публикации исходного кода.*
+Ниже — реальные контрольные превью, полученные в автоматическом пайплайне **LoraLearn** (обучение + автоматический eval + отбор чекпоинта на **RTX 4070 12 GiB**, вес адаптера `w = 0.8`):
+
+| Портрет (датасет из изображений) | Гибкость смены одежды (`02_outfit`) | Из видеоклипов → LoRA | Передача мелких деталей |
+| :---: | :---: | :---: | :---: |
+| <img src="assets/samples/sample_01_portrait_images.png" width="210" alt="Portrait SDXL v-pred" /> | <img src="assets/samples/sample_02_outfit_flex.png" width="210" alt="Outfit flexibility test" /> | <img src="assets/samples/sample_03_video_to_lora.png" width="210" alt="Video to LoRA Pony V6 XL" /> | <img src="assets/samples/sample_04_detail_transfer.png" width="210" alt="Detail transfer SDXL v-pred" /> |
+| `SDXL v-pred` · `step 1040`<br/>`CCIP = 0.821` | Чистая смена костюма<br/>без утечки исходного образа | `Pony V6 XL` · `step 1040`<br/>16 видеоклипов · `CCIP = 0.768` | `SDXL v-pred` · `step 1200`<br/>Точность черт и аксессуаров |
+
+### Сводка контрольных прогонов (RTX 4070, 12 GiB VRAM)
+
+| Сценарий | Входные данные | Базовая модель | Чекпоинт / вес | Сходство (`CCIP`) | Полный цикл (`TRAIN + EVAL`) |
+| --- | --- | --- | --- | ---: | ---: |
+| **Датасет из изображений** | 26 кадров | SDXL (`v-prediction`) | `step 1040`, `w = 0.8` | **0.821** | ~61 мин |
+| **Извлечение из видео** | 16 клипов → 26 кадров | SDXL (`Pony V6 XL`) | `step 1040`, `w = 0.8` | **0.768** | ~66 мин |
+| **Тест качества (CI)** | Unit + Integration + UI | — | — | **93 pytest + 10 Vitest** | `mypy strict` + `ruff` |
 
 ---
 
