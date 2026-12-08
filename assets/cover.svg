@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="LoraLearn — Автоматизированная платформа обучения и оценки LoRA">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0b0c"/>
+      <stop offset="100%" stop-color="#141417"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="400" fill="url(#bg)"/>
+
+  <!-- Subtle top and bottom borders -->
+  <rect x="0" y="0" width="1280" height="2" fill="#26262a"/>
+  <rect x="0" y="398" width="1280" height="2" fill="#26262a"/>
+
+  <!-- Subtle grid dots in corner -->
+  <g fill="#ffffff" fill-opacity="0.06">
+    <circle cx="1220" cy="40" r="2"/><circle cx="1240" cy="40" r="2"/><circle cx="1260" cy="40" r="2"/>
+    <circle cx="1220" cy="60" r="2"/><circle cx="1240" cy="60" r="2"/><circle cx="1260" cy="60" r="2"/>
+    <circle cx="1220" cy="80" r="2"/><circle cx="1240" cy="80" r="2"/><circle cx="1260" cy="80" r="2"/>
+  </g>
+
+  <!-- Left Hero Section -->
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Arial, sans-serif">
+    <!-- Tag pill -->
+    <rect x="56" y="64" width="186" height="28" rx="4" fill="#1c1c21" stroke="#32323a" stroke-width="1"/>
+    <text x="70" y="83" fill="#a1a1aa" font-size="12" font-weight="600" letter-spacing="1.8">PORTFOLIO SHOWCASE</text>
+
+    <!-- Main Title -->
+    <text x="56" y="158" fill="#ffffff" font-size="56" font-weight="800" letter-spacing="1.5">LORALEARN</text>
+
+    <!-- Accent line -->
+    <rect x="56" y="176" width="120" height="3" fill="url(#accent)"/>
+
+    <!-- Subtitle -->
+    <text x="56" y="218" fill="#e4e4e7" font-size="19" font-weight="500">Платформа обучения и оценки LoRA</text>
+
+    <!-- Stack line -->
+    <text x="56" y="254" fill="#a1a1aa" font-size="14" font-weight="400">SDXL • DiT • ONNX CUDA • Web UI • Automated Eval</text>
+
+    <!-- Footer caption -->
+    <text x="56" y="318" fill="#71717a" font-size="13">Локальный пайплайн полного цикла под 12 GiB VRAM.</text>
+    <text x="56" y="338" fill="#71717a" font-size="13">Воспроизводимые сборки, контроль весов SHA-256 и очередь прогонов.</text>
+  </g>
+
+  <!-- Main Vertical Divider -->
+  <line x1="472" y1="64" x2="472" y2="336" stroke="#2e2e35" stroke-width="1.5"/>
+
+  <!-- Right 4-Column Grid (2x2 clean modular cards) -->
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Arial, sans-serif">
+    <!-- Card 01 -->
+    <rect x="512" y="64" width="340" height="122" rx="8" fill="#131317" stroke="#24242b" stroke-width="1"/>
+    <text x="536" y="96" fill="#71717a" font-size="12" font-weight="700" letter-spacing="1.2">01 /</text>
+    <text x="536" y="124" fill="#ffffff" font-size="17" font-weight="700" letter-spacing="0.5">ДАТАСЕТ &amp; РАЗМЕТКА</text>
+    <text x="536" y="148" fill="#a1a1aa" font-size="13">Отбор кадров • ONNX-тегирование (CUDA)</text>
+    <text x="536" y="168" fill="#71717a" font-size="12">Маскирование (alpha / masked loss), редактор подписей</text>
+
+    <!-- Card 02 -->
+    <rect x="880" y="64" width="344" height="122" rx="8" fill="#131317" stroke="#24242b" stroke-width="1"/>
+    <text x="904" y="96" fill="#71717a" font-size="12" font-weight="700" letter-spacing="1.2">02 /</text>
+    <text x="904" y="124" fill="#ffffff" font-size="17" font-weight="700" letter-spacing="0.5">ОБУЧЕНИЕ &amp; VRAM</text>
+    <text x="904" y="148" fill="#a1a1aa" font-size="13">SDXL (eps / v-pred) • DiT • Персонаж / Стиль / Одежда</text>
+    <text x="904" y="168" fill="#71717a" font-size="12">Пик ≤ 9.8 GiB на RTX 4070 без выгрузки в WDDM</text>
+
+    <!-- Card 03 -->
+    <rect x="512" y="214" width="340" height="122" rx="8" fill="#131317" stroke="#24242b" stroke-width="1"/>
+    <text x="536" y="246" fill="#71717a" font-size="12" font-weight="700" letter-spacing="1.2">03 /</text>
+    <text x="536" y="274" fill="#ffffff" font-size="17" font-weight="700" letter-spacing="0.5">EVAL &amp; КОНТРОЛЬ КАЧЕСТВА</text>
+    <text x="536" y="298" fill="#a1a1aa" font-size="13">Автогенерация контрольных сеток • Контроль w=0.0</text>
+    <text x="536" y="318" fill="#71717a" font-size="12">Метрики CCIP, калибровка железа и строгий doctor.py</text>
+
+    <!-- Card 04 -->
+    <rect x="880" y="214" width="344" height="122" rx="8" fill="#131317" stroke="#24242b" stroke-width="1"/>
+    <text x="904" y="246" fill="#71717a" font-size="12" font-weight="700" letter-spacing="1.2">04 /</text>
+    <text x="904" y="274" fill="#ffffff" font-size="17" font-weight="700" letter-spacing="0.5">WEB UI &amp; ПОСТАВКА</text>
+    <text x="904" y="298" fill="#a1a1aa" font-size="13">TypeScript + Vite UI • Очереди прогонов и ETA</text>
+    <text x="904" y="318" fill="#71717a" font-size="12">Тестовые генерации и автосборка ZIP-релизов с README</text>
+  </g>
+</svg>
