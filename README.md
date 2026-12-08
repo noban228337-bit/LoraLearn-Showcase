@@ -120,6 +120,15 @@ LoraLearn/
 | <img src="assets/samples/sample_01_portrait_images.png" width="210" alt="Portrait SDXL v-pred" /> | <img src="assets/samples/sample_02_outfit_flex.png" width="210" alt="Outfit flexibility test" /> | <img src="assets/samples/sample_03_video_to_lora.png" width="210" alt="Video to LoRA Pony V6 XL" /> | <img src="assets/samples/sample_04_detail_transfer.png" width="210" alt="Detail transfer SDXL v-pred" /> |
 | `SDXL v-pred` · `step 1040`<br/>`CCIP = 0.821` | Чистая смена костюма<br/>без утечки исходного образа | `Pony V6 XL` · `step 1040`<br/>16 видеоклипов · `CCIP = 0.768` | `SDXL v-pred` · `step 1200`<br/>Точность черт и аксессуаров |
 
+### Матрицы автоматической оценки (Eval Contact Sheets: `step` × `weight`)
+
+Платформа автоматически строит контакт-листы по всем чекпоинтам (`step0624` → `step1248`) и весам (`w=0.0` контроль базовой модели → `w=1.0`), что позволяет объективно выбрать лучший чекпоинт и рабочий вес:
+
+| SDXL (`v-prediction`) — обучение по изображениям | Pony V6 XL — обучение из видеоклипов |
+| :---: | :---: |
+| <img src="assets/samples/eval_grid_sdxl_images.jpg" width="440" alt="Eval Contact Sheet SDXL v-pred" /> | <img src="assets/samples/eval_grid_pony_video.jpg" width="440" alt="Eval Contact Sheet Pony V6 XL" /> |
+| `w=0.0` (база) → `w=0.6 / 0.8 / 1.0` · `step0624..1248` | `w=0.0` (база) → `w=0.6 / 0.8 / 1.0` · `step0624..1248` |
+
 ### Сводка контрольных прогонов (RTX 4070, 12 GiB VRAM)
 
 | Сценарий | Входные данные | Базовая модель | Чекпоинт / вес | Сходство (`CCIP`) | Полный цикл (`TRAIN + EVAL`) |
